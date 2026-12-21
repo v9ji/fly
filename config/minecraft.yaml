@@ -1,0 +1,15 @@
+game: minecraft
+
+window:
+  title_contains: "Minecraft"   # java edition title is like "Minecraft 1.21.4"
+  require_focus: true           # only run when the window is in front
+  require_hidden_cursor: true   # cursor hidden = gameplay, visible = menu/inventory
+
+capture:
+  fps: 15
+  resize_width: 320             # downscale before processing, height keeps aspect ratio
+
+perception:
+  roi_top: 0.3                  # ignore the top 30% of the frame (sky)
+  roi_bottom: 1.0
+  zones: 2                      # left / right

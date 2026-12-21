@@ -1,0 +1,6 @@
+numpy
+opencv-python
+mss
+pygetwindow
+pywin32
+pyyaml
