@@ -1,7 +1,7 @@
 game: minecraft
 
 window:
-  title_contains: "Minecraft"   # java edition title is like "Minecraft 1.21.4"
+  title_contains: "Notepad"   # java edition title is like "Minecraft 1.21.4"
   require_focus: true           # only run when the window is in front
   require_hidden_cursor: true   # cursor hidden = gameplay, visible = menu/inventory
 
