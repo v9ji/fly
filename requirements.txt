@@ -4,3 +4,5 @@ mss
 pygetwindow
 pywin32
 pyyaml
+python-dotenv
+neuprint-python
