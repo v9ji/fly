@@ -1,9 +1,9 @@
 game: minecraft
 
 window:
-  title_contains: "Notepad"   # java edition title is like "Minecraft 1.21.4"
-  require_focus: true           # only run when the window is in front
-  require_hidden_cursor: true   # cursor hidden = gameplay, visible = menu/inventory
+  title_contains: "Minecraft"   # close the launcher, its title matches too
+  require_focus: true
+  require_hidden_cursor: true
 
 capture:
   fps: 15
@@ -13,3 +13,7 @@ perception:
   roi_top: 0.3                  # ignore the top 30% of the frame (sky)
   roi_bottom: 1.0
   zones: 2                      # left / right
+
+controls:
+  press_keys: true             # false = only print the move, true = really press it
+  hold_seconds: 0.2             # how long to hold the key
